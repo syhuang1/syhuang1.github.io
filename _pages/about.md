@@ -17,6 +17,7 @@ My research interests include large language models, vision-language models, mul
 # 🔥 News
 
 - *2026.08*: I will join The Chinese University of Hong Kong as a Ph.D. student in Computer Science and Engineering, advised by Prof. [Yu Cheng](https://ych133.github.io/).
+- *2026.05*: Our paper Persistent Visual Memory was released as an arXiv preprint.
 - *2026.05*: &nbsp;🎉🎉 Our paper DiffThinker was accepted to ICML 2026.
 - *2026.03*: Our paper GEMS was released as an arXiv preprint.
 - *2026.02*: &nbsp;🎉🎉 Our paper VideoSSR was accepted to CVPR 2026.
@@ -26,6 +27,10 @@ My research interests include large language models, vision-language models, mul
 - *2025.09*: &nbsp;🎉🎉 Our paper on sampling-efficient test-time scaling was accepted to NeurIPS 2025 as a Spotlight.
 
 # 📝 Publications
+
+- **[Persistent Visual Memory: Sustaining Perception for Deep Generation in LVLMs](https://arxiv.org/abs/2605.00814)**  
+  **Siyuan Huang**, Xiaoye Qu, Yafu Li, Tong Zhu, Zefeng He, Muxin Fu, Daizong Liu, Wei-Long Zheng, and Yu Cheng. arXiv preprint, 2026.  
+  [Code](https://github.com/huaixuheqing/PVM)
 
 - **[GEMS: Agent-Native Multimodal Generation with Memory and Skills](https://arxiv.org/abs/2603.28088)**  
   Zefeng He\*, **Siyuan Huang**\*, Xiaoye Qu, Yafu Li, Tong Zhu, Yu Cheng, and Yang Yang. arXiv preprint, 2026. \*Equal contribution.  
