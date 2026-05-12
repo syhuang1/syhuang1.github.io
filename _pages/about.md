@@ -62,15 +62,16 @@ My research interests include large language models, vision-language models, mul
 
 # 🎖 Honors and Awards
 
+- *2026* Outstanding Graduates of Shanghai
 - *2024 - 2025* National Scholarship
 - *2023 - 2024* National Scholarship
 
 # 📖 Educations
 
-- *Fall 2026 -* Ph.D. student, Computer Science and Engineering, The Chinese University of Hong Kong. Advisor: Prof. [Yu Cheng](https://ych133.github.io/).
+- *Fall 2026 - Present* Ph.D. student, Computer Science and Engineering, The Chinese University of Hong Kong. Advisor: Prof. [Yu Cheng](https://ych133.github.io/).
 - *2022 - 2026* B.S., Computer Science and Technology, Shanghai Jiao Tong University.
 
 # 💻 Internships
 
-- *Apr. 2026 - Present* Research Intern, Qwen Applications Business Group, Alibaba.
+- *Apr. 2026 - Present* Research Intern, Qwen Business Unit, Alibaba.
 - *Jun. 2025 - Apr. 2026* Research Intern, Center for Advanced Exploration, Shanghai Artificial Intelligence Laboratory.
