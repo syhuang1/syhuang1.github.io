@@ -68,7 +68,7 @@ My research interests include large language models, vision-language models, mul
 
 # 📖 Educations
 
-- *Fall 2026 - Present* Ph.D. student, Computer Science and Engineering, The Chinese University of Hong Kong. Advisor: Prof. [Yu Cheng](https://ych133.github.io/).
+- *2026 - Present* Ph.D. student, Computer Science and Engineering, The Chinese University of Hong Kong. Advisor: Prof. [Yu Cheng](https://ych133.github.io/).
 - *2022 - 2026* B.S., Computer Science and Technology, Shanghai Jiao Tong University.
 
 # 💻 Internships
