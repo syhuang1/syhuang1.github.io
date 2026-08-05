@@ -32,29 +32,11 @@ My research interests include large language models, vision-language models, mul
   Zefeng He\*, **Siyuan Huang**\*, Xiaoye Qu, Yafu Li, Tong Zhu, Yu Cheng, and Yang Yang. arXiv preprint, 2026. \*Equal contribution.  
   [Project](https://gems-gen.github.io/) | [Code](https://github.com/lcqysl/GEMS)
 
-- **[LatentMem: Customizing Latent Memory for Multi-Agent Systems](https://arxiv.org/abs/2602.03036)**  
-  Muxin Fu, Xiangyuan Xue, Yafu Li, Zefeng He, **Siyuan Huang**, Xiaoye Qu, Yu Cheng, and Yang Yang. arXiv preprint, 2026.  
-  [Code](https://github.com/KANABOON1/LatentMem)
-
-- **[DiffThinker: Towards Generative Multimodal Reasoning with Diffusion Models](https://arxiv.org/abs/2512.24165)**  
-  Zefeng He, Xiaoye Qu, Yafu Li, Tong Zhu, **Siyuan Huang**, and Yu Cheng. ICML 2026.  
-  [Project](https://diffthinker-project.github.io/) | [Code](https://github.com/lcqysl/DiffThinker)
-
-- **[VideoSSR: Video Self-Supervised Reinforcement Learning](https://arxiv.org/abs/2511.06281)**  
-  Zefeng He, Xiaoye Qu, Yafu Li, **Siyuan Huang**, Daizong Liu, and Yu Cheng. CVPR 2026.  
-  [Code](https://github.com/lcqysl/VideoSSR)
-
 - **[Spotlight on Token Perception for Multimodal Reinforcement Learning](https://arxiv.org/abs/2510.09285)**  
   **Siyuan Huang**, Xiaoye Qu, Yafu Li, Yun Luo, Zefeng He, Daizong Liu, and Yu Cheng. ICLR 2026.  
   [Code](https://github.com/huaixuheqing/VPPO-RL)
 
-- **[FrameThinker: Learning to Think with Long Videos via Multi-Turn Frame Spotlighting](https://arxiv.org/abs/2509.24304)**  
-  Zefeng He, Xiaoye Qu, Yafu Li, **Siyuan Huang**, Daizong Liu, and Yu Cheng. ICLR 2026.  
-  [Code](https://github.com/lcqysl/FrameThinker)
-
-- **[Sampling-Efficient Test-Time Scaling: Self-Estimating the Best-of-N Sampling in Early Decoding](https://arxiv.org/abs/2503.01422)**  
-  Yiming Wang, Pei Zhang, **Siyuan Huang**, Baosong Yang, Zhuosheng Zhang, Fei Huang, and Rui Wang. NeurIPS 2025 Spotlight.  
-  [Code](https://github.com/Alsace08/ST-BoN)
+For a complete list of publications, please visit my [Google Scholar](https://scholar.google.com/citations?user=Gw1kYZQAAAAJ) profile.
 
 # 🎖 Honors and Awards
 
