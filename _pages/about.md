@@ -12,7 +12,7 @@ redirect_from:
 
 I am a Ph.D. student in the Department of Computer Science and Engineering at The Chinese University of Hong Kong, advised by Prof. [Yu Cheng](https://ych133.github.io/). I received my B.S. in Computer Science and Technology from Shanghai Jiao Tong University in 2026.
 
-My research interests include large language models, vision-language models, multimodal agent systems, and self-evolving agents.
+My research interests include large language models, vision-language models, multi-agent systems, and self-evolving agents.
 
 # 🔥 News
 
