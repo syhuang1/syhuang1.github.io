@@ -20,7 +20,7 @@ My research interests include large language models, vision-language models, mul
 - *2026.05*: &nbsp;🎉🎉 Our paper DiffThinker was accepted to ICML 2026.
 - *2026.02*: &nbsp;🎉🎉 Our paper VideoSSR was accepted to CVPR 2026.
 - *2026.01*: &nbsp;🎉🎉 Two papers, Spotlight on Token Perception for Multimodal Reinforcement Learning and FrameThinker, were accepted to ICLR 2026.
-- *2025.09*: &nbsp;🎉🎉 Our paper on sampling-efficient test-time scaling was accepted to NeurIPS 2025 as a Spotlight.
+- *2025.09*: &nbsp;🎉🎉 Our paper Sampling-Efficient Test-Time Scaling: Self-Estimating the Best-of-N Sampling in Early Decoding was accepted to NeurIPS 2025 as a Spotlight.
 
 # 📝 Publications
 
