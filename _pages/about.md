@@ -10,13 +10,13 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am an undergraduate student in Computer Science and Technology at Shanghai Jiao Tong University. I will join the Department of Computer Science and Engineering at The Chinese University of Hong Kong as a Ph.D. student in Fall 2026, advised by Prof. [Yu Cheng](https://ych133.github.io/).
+I am a Ph.D. student in the Department of Computer Science and Engineering at The Chinese University of Hong Kong, advised by Prof. [Yu Cheng](https://ych133.github.io/). I received my B.S. in Computer Science and Technology from Shanghai Jiao Tong University in 2026.
 
 My research interests include large language models, vision-language models, multimodal agent systems, and self-evolving agents.
 
 # 🔥 News
 
-- *2026.08*: I will join The Chinese University of Hong Kong as a Ph.D. student in Computer Science and Engineering, advised by Prof. [Yu Cheng](https://ych133.github.io/).
+- *2026.08*: I joined The Chinese University of Hong Kong as a Ph.D. student in Computer Science and Engineering, advised by Prof. [Yu Cheng](https://ych133.github.io/).
 - *2026.05*: Our paper Persistent Visual Memory was released as an arXiv preprint.
 - *2026.05*: &nbsp;🎉🎉 Our paper DiffThinker was accepted to ICML 2026.
 - *2026.03*: Our paper GEMS was released as an arXiv preprint.
