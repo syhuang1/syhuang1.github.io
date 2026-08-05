@@ -24,6 +24,10 @@ My research interests include large language models, vision-language models, mul
 
 # 📝 Publications
 
+- **[Skill Self-Play: Pushing the Frontier of LLM Capability with Co-Evolving Skills](https://arxiv.org/abs/2607.22529)**  
+  **Siyuan Huang**, Pengyu Cheng, Haotian Liu, Tao Chen, Yihao Liu, Jingwei Ni, Shijie Zhou, Ziyi Yang, Gangwei Jiang, Mengyu Zhou, Yu Cheng, Xiaoxi Jiang, and Guanjun Jiang. arXiv preprint, 2026.  
+  [Code](https://github.com/Qwen-Applications/skill-self-play)
+
 - **[Persistent Visual Memory: Sustaining Perception for Deep Generation in LVLMs](https://arxiv.org/abs/2605.00814)**  
   **Siyuan Huang**, Xiaoye Qu, Yafu Li, Tong Zhu, Zefeng He, Muxin Fu, Daizong Liu, Wei-Long Zheng, and Yu Cheng. arXiv preprint, 2026.  
   [Code](https://github.com/huaixuheqing/PVM)
