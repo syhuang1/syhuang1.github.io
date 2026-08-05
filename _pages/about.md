@@ -19,8 +19,7 @@ My research interests include large language models, vision-language models, mul
 - *2026.08*: I joined The Chinese University of Hong Kong as a Ph.D. student in Computer Science and Engineering, advised by Prof. [Yu Cheng](https://ych133.github.io/).
 - *2026.05*: &nbsp;🎉🎉 Our paper DiffThinker was accepted to ICML 2026.
 - *2026.02*: &nbsp;🎉🎉 Our paper VideoSSR was accepted to CVPR 2026.
-- *2026.01*: &nbsp;🎉🎉 Our paper on token perception for multimodal reinforcement learning was accepted to ICLR 2026.
-- *2026.01*: &nbsp;🎉🎉 Our paper FrameThinker was accepted to ICLR 2026.
+- *2026.01*: &nbsp;🎉🎉 Two papers, Spotlight on Token Perception for Multimodal Reinforcement Learning and FrameThinker, were accepted to ICLR 2026.
 - *2025.09*: &nbsp;🎉🎉 Our paper on sampling-efficient test-time scaling was accepted to NeurIPS 2025 as a Spotlight.
 
 # 📝 Publications
