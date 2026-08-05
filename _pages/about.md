@@ -55,5 +55,5 @@ For a complete list of publications, please visit my [Google Scholar](https://sc
 
 # 💻 Internships
 
-- *Apr. 2026 - Present* Research Intern, Qwen Business Unit, Alibaba.
+- *Apr. 2026 - Jul. 2026* Research Intern, Qwen Business Unit, Alibaba.
 - *Jun. 2025 - Apr. 2026* Research Intern, Center for Advanced Exploration, Shanghai Artificial Intelligence Laboratory.
