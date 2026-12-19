@@ -10,7 +10,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a Ph.D. student in the Department of Computer Science and Engineering at The Chinese University of Hong Kong, advised by Prof. [Yu Cheng](https://ych133.github.io/). I received my B.Eng. in Computer Science and Technology (Zhiyuan Honors Program JOHN Class) from Shanghai Jiao Tong University in 2026.
+I am a Ph.D. student in the Department of Computer Science and Engineering at The Chinese University of Hong Kong. My advisor is Prof. [Yu Cheng](https://ych133.github.io/), and my co-supervisor is [Songtao Lu](https://songtaogithub.github.io/). I received my B.Eng. in Computer Science and Technology (Zhiyuan Honors Program JOHN Class) from Shanghai Jiao Tong University in 2026.
 
 My research interests include large language models, vision-language models, multi-agent systems, and self-evolving agents.
 
@@ -50,7 +50,7 @@ For a complete list of publications, please visit my [Google Scholar](https://sc
 
 # 📖 Educations
 
-- *2026 - Present* Ph.D. student, Computer Science and Engineering, The Chinese University of Hong Kong. Advisor: Prof. [Yu Cheng](https://ych133.github.io/).
+- *2026 - Present* Ph.D. student, Computer Science and Engineering, The Chinese University of Hong Kong. Advisor: Prof. [Yu Cheng](https://ych133.github.io/). Co-supervisor: [Songtao Lu](https://songtaogithub.github.io/).
 - *2022 - 2026* B.Eng., Computer Science and Technology (Zhiyuan Honors Program JOHN Class), Shanghai Jiao Tong University.
 
 # 💻 Internships
