@@ -35,7 +35,7 @@ My research interests include large language models, vision-language models, mul
   [Code](https://github.com/huaixuheqing/PVM)
 
 - **[GEMS: Agent-Native Multimodal Generation with Memory and Skills](https://arxiv.org/abs/2603.28088)**  
-  Zefeng He\*, **Siyuan Huang**\*, Xiaoye Qu, Yafu Li, Tong Zhu, Yu Cheng, and Yang Yang. arXiv preprint, 2026. \*Equal contribution.  
+  Zefeng He\*, **Siyuan Huang**\*, Xiaoye Qu, Yafu Li, Tong Zhu, Yu Cheng, and Yang Yang. ICLR 2027. \*Equal contribution.  
   [Project](https://gems-gen.github.io/) | [Code](https://github.com/lcqysl/GEMS)
 
 - **[Spotlight on Token Perception for Multimodal Reinforcement Learning](https://arxiv.org/abs/2510.09285)**  
