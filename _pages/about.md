@@ -16,6 +16,7 @@ My research interests include large language models, vision-language models, mul
 
 # 🔥 News
 
+- *2026.12*: &nbsp;🎉 Our paper GEMS was accepted to ICLR 2027.
 - *2026.08*: &nbsp;🎉 Two papers, LatentMem and GD²PO, were accepted to EMNLP 2026 (Main and Findings, respectively).
 - *2026.08*: I joined The Chinese University of Hong Kong as a Ph.D. student in Computer Science and Engineering, supervised by Prof. [Yu Cheng](https://ych133.github.io/) and co-supervised by Prof. [Songtao Lu](https://songtaogithub.github.io/).
 - *2026.05*: &nbsp;🎉 Our paper DiffThinker was accepted to ICML 2026.
