@@ -10,14 +10,14 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a Ph.D. student in the Department of Computer Science and Engineering at The Chinese University of Hong Kong. I am supervised by Prof. [Yu Cheng](https://ych133.github.io/) and co-supervised by [Songtao Lu](https://songtaogithub.github.io/). I received my B.Eng. in Computer Science and Technology (Zhiyuan Honors Program JOHN Class) from Shanghai Jiao Tong University in 2026.
+I am a Ph.D. student in the Department of Computer Science and Engineering at The Chinese University of Hong Kong. I am supervised by Prof. [Yu Cheng](https://ych133.github.io/) and co-supervised by Prof. [Songtao Lu](https://songtaogithub.github.io/). I received my B.Eng. in Computer Science and Technology (Zhiyuan Honors Program JOHN Class) from Shanghai Jiao Tong University in 2026.
 
 My research interests include large language models, vision-language models, multi-agent systems, and self-evolving agents.
 
 # 🔥 News
 
 - *2026.08*: &nbsp;🎉 Two papers, LatentMem and GD²PO, were accepted to EMNLP 2026 (Main and Findings, respectively).
-- *2026.08*: I joined The Chinese University of Hong Kong as a Ph.D. student in Computer Science and Engineering, supervised by Prof. [Yu Cheng](https://ych133.github.io/) and co-supervised by [Songtao Lu](https://songtaogithub.github.io/).
+- *2026.08*: I joined The Chinese University of Hong Kong as a Ph.D. student in Computer Science and Engineering, supervised by Prof. [Yu Cheng](https://ych133.github.io/) and co-supervised by Prof. [Songtao Lu](https://songtaogithub.github.io/).
 - *2026.05*: &nbsp;🎉 Our paper DiffThinker was accepted to ICML 2026.
 - *2026.02*: &nbsp;🎉 Our paper VideoSSR was accepted to CVPR 2026.
 - *2026.01*: &nbsp;🎉 Two papers, Spotlight on Token Perception for Multimodal Reinforcement Learning and FrameThinker, were accepted to ICLR 2026.
@@ -51,7 +51,7 @@ For a complete list of publications, please visit my [Google Scholar](https://sc
 
 # 📖 Educations
 
-- *2026 - Present* Ph.D. student, Computer Science and Engineering, The Chinese University of Hong Kong. Supervisor: Prof. [Yu Cheng](https://ych133.github.io/). Co-supervisor: [Songtao Lu](https://songtaogithub.github.io/).
+- *2026 - Present* Ph.D. student, Computer Science and Engineering, The Chinese University of Hong Kong. Supervisor: Prof. [Yu Cheng](https://ych133.github.io/). Co-supervisor: Prof. [Songtao Lu](https://songtaogithub.github.io/).
 - *2022 - 2026* B.Eng., Computer Science and Technology (Zhiyuan Honors Program JOHN Class), Shanghai Jiao Tong University.
 
 # 💻 Internships
