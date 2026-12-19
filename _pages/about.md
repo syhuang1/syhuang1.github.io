@@ -16,8 +16,8 @@ My research interests include large language models, vision-language models, mul
 
 # 🔥 News
 
-- *2026.08*: &nbsp;🎉 Two papers, LatentMem and GD²PO, were accepted to the EMNLP 2026 main conference and Findings of EMNLP 2026, respectively.
-- *2026.08*: I joined The Chinese University of Hong Kong as a Ph.D. student in Computer Science and Engineering, advised by Prof. [Yu Cheng](https://ych133.github.io/).
+- *2026.08*: &nbsp;🎉 Two papers, LatentMem and GD²PO, were accepted to EMNLP 2026 (Main and Findings, respectively).
+- *2026.08*: I joined The Chinese University of Hong Kong as a Ph.D. student in Computer Science and Engineering, supervised by Prof. [Yu Cheng](https://ych133.github.io/) and co-supervised by [Songtao Lu](https://songtaogithub.github.io/).
 - *2026.05*: &nbsp;🎉 Our paper DiffThinker was accepted to ICML 2026.
 - *2026.02*: &nbsp;🎉 Our paper VideoSSR was accepted to CVPR 2026.
 - *2026.01*: &nbsp;🎉 Two papers, Spotlight on Token Perception for Multimodal Reinforcement Learning and FrameThinker, were accepted to ICLR 2026.
