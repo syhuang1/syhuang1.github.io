@@ -59,4 +59,4 @@ For a complete list of publications, please visit my [Google Scholar](https://sc
 
 - *Dec. 2026 - Present* Intern, Ant Ling Team, Ant Group.
 - *Apr. 2026 - Jul. 2026* Research Intern, Qwen Business Unit, Alibaba.
-- *Jun. 2025 - Apr. 2026* Research Intern, Center for Advanced Exploration, Shanghai Artificial Intelligence Laboratory.
+- *Jun. 2025 - Apr. 2026* Research Intern, Shanghai Artificial Intelligence Laboratory.
