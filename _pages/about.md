@@ -28,23 +28,19 @@ My research interests include large language models, vision-language models, mul
 
 - **[Skill Self-Play: Pushing the Frontier of LLM Capability with Co-Evolving Skills](https://arxiv.org/abs/2607.22529)**  
   **Siyuan Huang**, Pengyu Cheng, Haotian Liu, Tao Chen, Yihao Liu, Jingwei Ni, Shijie Zhou, Ziyi Yang, Gangwei Jiang, Mengyu Zhou, Yu Cheng, Xiaoxi Jiang, and Guanjun Jiang.  
-  arXiv preprint, 2026.  
-  [Code](https://github.com/Qwen-Applications/skill-self-play)
+  arXiv preprint, 2026. | [Code](https://github.com/Qwen-Applications/skill-self-play)
 
 - **[Persistent Visual Memory: Sustaining Perception for Deep Generation in LVLMs](https://arxiv.org/abs/2605.00814)**  
   **Siyuan Huang**, Xiaoye Qu, Yafu Li, Tong Zhu, Zefeng He, Muxin Fu, Daizong Liu, Wei-Long Zheng, and Yu Cheng.  
-  arXiv preprint, 2026.  
-  [Code](https://github.com/huaixuheqing/PVM)
+  arXiv preprint, 2026. | [Code](https://github.com/huaixuheqing/PVM)
 
 - **[GEMS: Agent-Native Multimodal Generation with Memory and Skills](https://arxiv.org/abs/2603.28088)**  
   Zefeng He\*, **Siyuan Huang**\*, Xiaoye Qu, Yafu Li, Tong Zhu, Yu Cheng, and Yang Yang.  
-  ICLR 2027. \*Equal contribution.  
-  [Project](https://gems-gen.github.io/) | [Code](https://github.com/lcqysl/GEMS)
+  ICLR 2027. \*Equal contribution. | [Project](https://gems-gen.github.io/) | [Code](https://github.com/lcqysl/GEMS)
 
 - **[Spotlight on Token Perception for Multimodal Reinforcement Learning](https://arxiv.org/abs/2510.09285)**  
   **Siyuan Huang**, Xiaoye Qu, Yafu Li, Yun Luo, Zefeng He, Daizong Liu, and Yu Cheng.  
-  ICLR 2026.  
-  [Code](https://github.com/huaixuheqing/VPPO-RL)
+  ICLR 2026. | [Code](https://github.com/huaixuheqing/VPPO-RL)
 
 For a complete list of publications, please visit my [Google Scholar](https://scholar.google.com/citations?user=Gw1kYZQAAAAJ) profile.
 
